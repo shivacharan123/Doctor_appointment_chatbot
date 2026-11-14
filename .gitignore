@@ -1,0 +1,52 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Private keys and local credentials
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+credentials.json
+**/credentials.json
+secrets/
+**/secrets/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+mdvenv/
+
+# Node.js and frontend build output
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+build/
+**/build/
+.vercel/
+
+# Local data that may contain patient information
+backend/appointments.csv
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs and local OS/editor files
+*.log
+npm-debug.log*
+yarn-debug.log*
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json

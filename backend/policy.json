@@ -1,0 +1,20 @@
+{
+  "max_doctors": 3,
+  "min_relative_score": 0.6,
+  "fallback_specialization": "General Physician",
+  "required_for_all": ["mbbs"],
+  "qualification_rules": {
+    "General Physician": [],
+    "Cardiologist": ["cardiology"],
+    "Dermatologist": ["dermatology"],
+    "ENT Specialist": ["ent", "otorhinolaryngology"],
+    "Orthopedic": ["orthopedics", "orthopaedics", "orthopedic"],
+    "Neurologist": ["neurology"],
+    "Gastroenterologist": ["gastroenterology"],
+    "Pulmonologist": ["pulmonology", "pulmonary medicine", "respiratory medicine"],
+    "Pediatrician": ["pediatrics", "paediatrics"],
+    "Gynecologist": ["gynecology", "gynaecology", "obstetrics"]
+  },
+  "child_only_specializations": ["Pediatrician"],
+  "child_priority": {"specialization": "Pediatrician", "bonus": 3}
+}

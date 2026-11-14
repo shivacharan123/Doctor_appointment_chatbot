@@ -1,0 +1,13 @@
+langchain
+langchain-classic
+langchain-openai
+langchain-community
+faiss-cpu
+pypdf
+pandas
+python-dotenv
+reportlab
+langchain-google-genai
+langchain_groq
+fastapi
+uvicorn[standard]

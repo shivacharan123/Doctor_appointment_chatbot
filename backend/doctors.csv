@@ -1,0 +1,11 @@
+doctor_id,name,specialization,treats,education,availability
+D001,Dr. Anil Sharma,General Physician,fever; cold; cough; body ache; fatigue; weakness; headache; general checkup; infection,MBBS,Mon-Sat 9am-5pm
+D002,Dr. Meera Iyer,Cardiologist,chest pain; palpitations; high blood pressure; shortness of breath; heart problems; dizziness,MBBS; MD (Cardiology),Mon-Fri 10am-2pm
+D003,Dr. Rohan Verma,Dermatologist,skin rash; itching; acne; hair loss; allergy; eczema; fungal infection; pimples,MBBS; MD (Dermatology),Mon-Sat 11am-4pm
+D004,Dr. Sana Khan,ENT Specialist,ear pain; sore throat; sinus; blocked nose; hearing problem; tonsils; throat pain; nose bleeding,MBBS; MS (ENT),Tue-Sat 10am-3pm
+D005,Dr. Vikram Reddy,Orthopedic,joint pain; back pain; knee pain; fracture; neck pain; muscle pain; shoulder pain; sprain,MBBS; MS (Orthopedics),Mon-Fri 9am-1pm
+D006,Dr. Priya Nair,Neurologist,migraine; severe headache; numbness; seizures; memory loss; tremors; tingling; dizziness,MBBS; DM (Neurology),Mon-Thu 2pm-6pm
+D007,Dr. Arjun Das,Gastroenterologist,stomach pain; acidity; vomiting; diarrhea; constipation; bloating; indigestion; nausea; loose motions,MBBS; DM (Gastroenterology),Mon-Fri 10am-2pm
+D008,Dr. Kavita Rao,Pulmonologist,breathing difficulty; asthma; persistent cough; wheezing; chest congestion; shortness of breath,MBBS; MD (Pulmonology),Mon-Sat 4pm-7pm
+D009,Dr. Neha Joshi,Pediatrician,child fever; child cough; baby not eating; vaccination; child rash; growth problems,MBBS; MD (Pediatrics),Mon-Sat 9am-6pm
+D010,Dr. Sunita Patil,Gynecologist,period problems; pregnancy; irregular periods; pelvic pain; PCOS; menopause,MBBS; MS (Obstetrics & Gynecology),Mon-Fri 11am-5pm

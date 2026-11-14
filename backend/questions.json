@@ -1,0 +1,160 @@
+{
+  "age": {
+    "question": "Who is the visit for?",
+    "multi": false,
+    "options": [
+      {"id": "child", "label": "A child (under 14 years)"},
+      {"id": "adult", "label": "An adult (14 years or older)"}
+    ]
+  },
+
+  "area": {
+    "question": "Which kind of problem is troubling you the most? (select all that apply)",
+    "multi": true,
+    "options": [
+      {"id": "general", "label": "Fever, cold or general weakness"},
+      {"id": "head", "label": "Head, nerves or dizziness", "keywords": ["headache"]},
+      {"id": "chest", "label": "Chest, heart or breathing", "keywords": ["chest", "heart"]},
+      {"id": "stomach", "label": "Stomach or digestion", "keywords": ["stomach"]},
+      {"id": "skin", "label": "Skin or hair", "keywords": ["skin"]},
+      {"id": "bones", "label": "Bones, joints or muscles"},
+      {"id": "ent", "label": "Ear, nose or throat", "keywords": ["ear", "throat", "nose"]},
+      {"id": "women", "label": "Women's health (periods, pregnancy)", "only_age": "adult"}
+    ]
+  },
+
+  "symptoms": {
+    "general": {
+      "question": "Do you have any of these? (select all that apply)",
+      "options": [
+        {"id": "fever", "label": "Fever", "keywords": ["fever", "child fever"]},
+        {"id": "cold", "label": "Cold or runny nose", "keywords": ["cold"]},
+        {"id": "cough", "label": "Cough", "keywords": ["cough", "child cough"]},
+        {"id": "bodyache", "label": "Body aches", "keywords": ["body ache"]},
+        {"id": "fatigue", "label": "Tiredness or weakness", "keywords": ["fatigue", "weakness"]},
+        {"id": "child_vacc", "label": "Vaccination or growth check", "keywords": ["vaccination", "growth problems"], "only_age": "child"},
+        {"id": "child_eat", "label": "Child is not eating well", "keywords": ["baby not eating"], "only_age": "child"},
+        {"id": "none_general", "label": "None of these", "exclusive": true}
+      ]
+    },
+    "head": {
+      "question": "Which of these describe your head or nerve problem? (select all that apply)",
+      "options": [
+        {"id": "headache", "label": "Headache", "keywords": ["headache"]},
+        {"id": "migraine", "label": "Severe or recurring migraine-type headache", "keywords": ["migraine", "severe headache"]},
+        {"id": "dizzy", "label": "Dizziness", "keywords": ["dizziness"]},
+        {"id": "numb", "label": "Numbness or tingling", "keywords": ["numbness", "tingling"]},
+        {"id": "seizure", "label": "Seizures or fits", "keywords": ["seizures"]},
+        {"id": "memory", "label": "Memory problems or tremors", "keywords": ["memory loss", "tremors"]},
+        {"id": "red_stroke", "label": "Sudden weakness on one side, face drooping or slurred speech", "red_flag": true},
+        {"id": "red_faint", "label": "Fainting or loss of consciousness", "red_flag": true},
+        {"id": "none_head", "label": "None of these", "exclusive": true}
+      ]
+    },
+    "chest": {
+      "question": "Which of these describe your chest or breathing problem? (select all that apply)",
+      "options": [
+        {"id": "chest_pain", "label": "Chest pain or pressure", "keywords": ["chest pain"]},
+        {"id": "breath", "label": "Shortness of breath", "keywords": ["shortness of breath", "breathing difficulty"]},
+        {"id": "palpitations", "label": "Fast or irregular heartbeat", "keywords": ["palpitations"]},
+        {"id": "bp", "label": "High blood pressure", "keywords": ["high blood pressure"]},
+        {"id": "cough_long", "label": "Cough lasting more than 2 weeks", "keywords": ["persistent cough"]},
+        {"id": "wheeze", "label": "Wheezing or asthma", "keywords": ["wheezing", "asthma"]},
+        {"id": "red_heart", "label": "Severe chest pain spreading to arm or jaw, with sweating", "red_flag": true},
+        {"id": "red_breath", "label": "Struggling to breathe even while resting", "red_flag": true},
+        {"id": "none_chest", "label": "None of these", "exclusive": true}
+      ]
+    },
+    "stomach": {
+      "question": "Which of these describe your stomach problem? (select all that apply)",
+      "options": [
+        {"id": "stomach_pain", "label": "Stomach pain", "keywords": ["stomach pain"]},
+        {"id": "acidity", "label": "Acidity or indigestion", "keywords": ["acidity", "indigestion"]},
+        {"id": "vomit", "label": "Vomiting or nausea", "keywords": ["vomiting", "nausea"]},
+        {"id": "diarrhea", "label": "Loose motions", "keywords": ["diarrhea", "loose motions"]},
+        {"id": "constipation", "label": "Constipation or bloating", "keywords": ["constipation", "bloating"]},
+        {"id": "red_gi", "label": "Vomiting blood or black stools", "red_flag": true},
+        {"id": "none_stomach", "label": "None of these", "exclusive": true}
+      ]
+    },
+    "skin": {
+      "question": "Which of these describe your skin or hair problem? (select all that apply)",
+      "options": [
+        {"id": "rash", "label": "Skin rash or itching", "keywords": ["skin rash", "itching", "child rash"]},
+        {"id": "acne", "label": "Acne or pimples", "keywords": ["acne", "pimples"]},
+        {"id": "hair", "label": "Hair loss", "keywords": ["hair loss"]},
+        {"id": "allergy", "label": "Allergy or eczema", "keywords": ["allergy", "eczema"]},
+        {"id": "fungal", "label": "Fungal infection", "keywords": ["fungal infection"]},
+        {"id": "red_swell", "label": "Swelling of face or lips with difficulty breathing", "red_flag": true},
+        {"id": "none_skin", "label": "None of these", "exclusive": true}
+      ]
+    },
+    "bones": {
+      "question": "Which of these describe your bone, joint or muscle problem? (select all that apply)",
+      "options": [
+        {"id": "joint", "label": "Joint pain", "keywords": ["joint pain"]},
+        {"id": "back", "label": "Back or neck pain", "keywords": ["back pain", "neck pain"]},
+        {"id": "knee", "label": "Knee or shoulder pain", "keywords": ["knee pain", "shoulder pain"]},
+        {"id": "muscle", "label": "Muscle pain or sprain", "keywords": ["muscle pain", "sprain"]},
+        {"id": "fracture", "label": "Injury or suspected fracture", "keywords": ["fracture"]},
+        {"id": "none_bones", "label": "None of these", "exclusive": true}
+      ]
+    },
+    "ent": {
+      "question": "Which of these describe your ear, nose or throat problem? (select all that apply)",
+      "options": [
+        {"id": "ear", "label": "Ear pain or hearing problem", "keywords": ["ear pain", "hearing problem"]},
+        {"id": "throat", "label": "Sore throat or tonsils", "keywords": ["sore throat", "tonsils", "throat pain"]},
+        {"id": "sinus", "label": "Blocked nose or sinus", "keywords": ["sinus", "blocked nose"]},
+        {"id": "nosebleed", "label": "Nose bleeding", "keywords": ["nose bleeding"]},
+        {"id": "none_ent", "label": "None of these", "exclusive": true}
+      ]
+    },
+    "women": {
+      "question": "Which of these describe your women's health concern? (select all that apply)",
+      "options": [
+        {"id": "periods", "label": "Irregular or painful periods", "keywords": ["irregular periods", "period problems"]},
+        {"id": "pregnancy", "label": "Pregnancy-related care", "keywords": ["pregnancy"]},
+        {"id": "pelvic", "label": "Pelvic pain", "keywords": ["pelvic pain"]},
+        {"id": "pcos", "label": "PCOS or menopause", "keywords": ["pcos", "menopause"]},
+        {"id": "red_bleed", "label": "Very heavy bleeding", "red_flag": true},
+        {"id": "none_women", "label": "None of these", "exclusive": true}
+      ]
+    }
+  },
+
+  "associated": {
+    "question": "Do you also have any of these along with your main problem? (select all that apply)",
+    "multi": true,
+    "options": [
+      {"id": "fever", "label": "Fever", "keywords": ["fever", "child fever"]},
+      {"id": "fatigue", "label": "Tiredness or weakness", "keywords": ["fatigue", "weakness"]},
+      {"id": "vomit", "label": "Vomiting or nausea", "keywords": ["vomiting", "nausea"]},
+      {"id": "dizzy", "label": "Dizziness", "keywords": ["dizziness"]},
+      {"id": "bodyache", "label": "Body aches", "keywords": ["body ache"]},
+      {"id": "headache", "label": "Headache", "keywords": ["headache"]},
+      {"id": "none_assoc", "label": "None of these", "exclusive": true}
+    ]
+  },
+
+  "duration": {
+    "question": "How long have you had these problems?",
+    "multi": false,
+    "options": [
+      {"id": "lt3", "label": "Less than 3 days"},
+      {"id": "d3_7", "label": "3 to 7 days"},
+      {"id": "w1_4", "label": "1 to 4 weeks"},
+      {"id": "over_month", "label": "More than a month"}
+    ]
+  },
+
+  "severity": {
+    "question": "How severe is the problem?",
+    "multi": false,
+    "options": [
+      {"id": "mild", "label": "Mild: I can do my normal activities"},
+      {"id": "moderate", "label": "Moderate: it affects my daily routine"},
+      {"id": "severe", "label": "Severe: it is very hard to bear"}
+    ]
+  }
+}
