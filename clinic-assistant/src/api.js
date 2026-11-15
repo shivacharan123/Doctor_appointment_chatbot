@@ -1,6 +1,11 @@
-const API_BASE_URL = (import.meta.env.VITE_API_BASE_URL ?? "").replace(/\/+$/, "");
+const configuredApiBaseUrl = import.meta.env.VITE_API_BASE_URL?.trim() ?? "";
+const API_BASE_URL = configuredApiBaseUrl.replace(/\/+$/, "");
 
 async function request(path, options = {}) {
+  if (import.meta.env.PROD && !API_BASE_URL) {
+    throw new Error("Set VITE_API_BASE_URL to your deployed backend URL in Vercel.");
+  }
+
   const response = await fetch(`${API_BASE_URL}/api${path}`, {
     headers: { "Content-Type": "application/json" },
     ...options,

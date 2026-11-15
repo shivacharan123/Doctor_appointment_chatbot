@@ -18,11 +18,12 @@ cors_origins = [
     for origin in os.getenv("CORS_ORIGINS", "").split(",")
     if origin.strip()
 ]
+
 if not cors_origins:
     cors_origins = [
         "http://localhost:5173",
         "http://127.0.0.1:5173",
-        "https://doctor-appointment-chatbot-f3xh.vercel.app/",
+        "https://doctor-appointment-chatbot-f3xh.vercel.app",
     ]
 
 app.add_middleware(

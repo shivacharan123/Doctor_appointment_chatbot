@@ -37,12 +37,16 @@ to a publicly reachable Python host, then set these environment variables:
 - On the backend host, set `CORS_ORIGINS` to the frontend origin, such as
   `https://your-project.vercel.app`. For multiple origins, separate them with
   commas.
-- In the Vercel frontend project, set `VITE_API_BASE_URL` to the backend's
-  origin, such as `https://your-api-host.example.com` (without `/api`).
+- In Vercel, set the project's **Root Directory** to `clinic-assistant`, then
+  add `VITE_API_BASE_URL` in **Project Settings → Environment Variables**. Its
+  value should be the backend's origin, such as
+  `https://your-api-host.example.com` (without `/api`).
 
-Redeploy after changing environment variables. Add your actual deployed
-frontend URL to `CORS_ORIGINS` once Vercel provides it. The backend defaults to
-the local development origins when `CORS_ORIGINS` is unset.
+Apply the variable to the environments you use (Production, Preview, and/or
+Development), then redeploy. Add the exact deployed frontend origin to
+`CORS_ORIGINS` on the backend. The backend defaults to local development
+origins and the production frontend origin configured in `backend/main.py`
+when `CORS_ORIGINS` is unset.
 
 ## API endpoints
 
