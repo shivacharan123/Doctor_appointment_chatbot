@@ -1,5 +1,6 @@
 """FastAPI endpoints for the clinic triage and appointment frontend."""
 
+import os
 import re
 from datetime import datetime
 import pandas as pd
@@ -12,12 +13,20 @@ import engine
 
 app = FastAPI(title="Clinic Assistant API", version="1.0.0")
 
-app.add_middleware(
-    CORSMiddleware,
-    allow_origins=[
+cors_origins = [
+    origin.strip().rstrip("/")
+    for origin in os.getenv("CORS_ORIGINS", "").split(",")
+    if origin.strip()
+]
+if not cors_origins:
+    cors_origins = [
         "http://localhost:5173",
         "http://127.0.0.1:5173",
-    ],
+    ]
+
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=cors_origins,
     allow_credentials=False,
     allow_methods=["GET", "POST"],
     allow_headers=["Content-Type"],

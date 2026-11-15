@@ -29,6 +29,21 @@ npm run dev
 Open the URL Vite prints, normally `http://localhost:5173`. Vite proxies `/api`
 requests to the local FastAPI server.
 
+## Configure deployment
+
+The Vite proxy only works during local development. Deploy the FastAPI backend
+to a publicly reachable Python host, then set these environment variables:
+
+- On the backend host, set `CORS_ORIGINS` to the frontend origin, such as
+  `https://your-project.vercel.app`. For multiple origins, separate them with
+  commas.
+- In the Vercel frontend project, set `VITE_API_BASE_URL` to the backend's
+  origin, such as `https://your-api-host.example.com` (without `/api`).
+
+Redeploy after changing environment variables. Add your actual deployed
+frontend URL to `CORS_ORIGINS` once Vercel provides it. The backend defaults to
+the local development origins when `CORS_ORIGINS` is unset.
+
 ## API endpoints
 
 - `POST /api/triage/step` — get the next question for the submitted answers.
