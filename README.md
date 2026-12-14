@@ -1,5 +1,7 @@
 # Clinic Assistant
 
+[![Unit tests](https://github.com/shivacharan123/Doctor_appointment_chatbot/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/shivacharan123/Doctor_appointment_chatbot/actions/workflows/tests.yml)
+
 A React and FastAPI prototype for finding a doctor and booking an appointment. A guided questionnaire narrows the choices, then the patient can review open slots and request a time.
 
 **[Try the booking walkthrough](https://shivacharan123.github.io/shiva_charan_gaddala.github.io/demos/clinic.html)** · Sample slots only. The demo runs in your browser and creates no appointments.
